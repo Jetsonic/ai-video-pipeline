@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+env/
+
+# Outputs (large generated files)
+outputs/
+
+# Model cache
+*.ckpt
+*.safetensors
+*.bin
+
+# Audio/video artifacts
+*.wav
+*.mp4
+*.mp3
+
+# OS
+.DS_Store
+Thumbs.db
