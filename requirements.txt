@@ -1,1 +1,12 @@
-anthropic>=0.50.0
+ollama
+ddgs
+beautifulsoup4
+requests
+numpy
+soundfile
+kokoro
+pillow
+torch
+diffusers
+transformers
+accelerate
